@@ -17,7 +17,7 @@ permissions:
 
 jobs:
   macOS:
-    runs-on: macos-26
+    runs-on: "t5host-5e53f5d20d46cdace4f2-0"
     timeout-minutes: 15
     steps:
     - name: Select appropriate Xcode version
@@ -31,7 +31,7 @@ jobs:
         swift build
 
   linux:
-    runs-on: ubuntu-latest
+    runs-on: "t5host-5e53f5d20d46cdace4f2-parked"
     timeout-minutes: 15
     strategy:
       matrix:
